@@ -4,8 +4,9 @@
   --mer-white: #FFFFFF;
   --mer-cream: #FFF8E7;
   --mer-gold: #C9A227;
-  --mer-brown: #8B4513;
-  --mer-grey: #777777;
+  --mer-light-yellow: #fff59d;
+  --mer-soft-white: #d9d9d9;
+  --mer-soft-black: #1a1a1a;
 }
 
 #cart-bar {
@@ -19,25 +20,32 @@
   z-index: 100;
 }
 nav-bar{
-  display:flex;
-  flex-direction: column;
   color: var(--mer-cream);
 }
+
 a {
+  display: flex;
+  flex-direction: column;
   color: var(--mer-cream);
   text-decoration: none;
+  padding: 4px;
+}
+
+#mer-signature h3,
+#mer-signature p {
+  color: var(--mer-white);
 }
 
 .big {
-  color: var(--mer-yellow);
+  color: var(--mer-yellow) ! important;
+  font-size: 40px;
 }
   .main {
     display: flex;
     flex-direction: column;
-    gap: 15px;
   }
 body {
-  width: 100%;
+  width: 100vw;
   padding: 60px 12px 24px 12px; 
   font-family: Arial, sans-serif;
   background: var(--mer-black);
@@ -46,11 +54,13 @@ body {
   box-sizing: border-box;
 }
 
-button {
+button{
   background: var(--mer-gold);
   color: var(--mer-white);
   border: none;
   padding: 10px 16px;
+  width: 110px;
+  height: 30px;
   border-radius: 20px;
   font-size: 15px;
   font-weight: bold;
@@ -59,80 +69,86 @@ button {
   white-space: nowrap; 
 }
 
-button[onclick*="-1"],
-button[onclick*=", 1)"] {
+button[onclick*="-1"] {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 38px;
-  height: 38px;
+  width: 18px;
+  height: 18px;
   padding: 0; 
   border-radius: 50%;
   font-size: 18px;
+  background-color: var(--mer-black);
+  color: var(--mer-white);
+  border: 1px solid var(--mer-white);
 }
 
 button:active { transform: scale(0.95); }
 
-.regular-dish {
-  background: var(--mer-yellow);
-  color: var(--mer-black);
-  border-radius: 15px;
-  padding: 16px;
-  width: 100%;
-  box-sizing: border-box;
-} /*stopped here*/
+img {
+  width: 80vw;
+  height: auto;
+  border-radius: 50px;
+  margin: 5px auto;
+  display: block;
+  border: 2px solid var(--mer-black);
+}
 
-.regular-dish h3 {
-  color: var(--mer-black); 
+h1 {
+  color: var(--mer-yellow);
+  font-size: 30px;
+}
+
+h2 {
+  color: var(--mer-yellow);
+  font-size: 18px;
+}
+
+#mer-signature {
+  background-color: var(--mer-soft-black);
+  width: 100vw;
+  margin: 5px;
+  padding: 5px;
+  border-radius: 20px;
+  border: 1px solid var(--mer-white);
 }
 
 .main-dish {
-  background: var(--mer-white);
-  padding: 16px;
-  border-radius: 15px;
-  margin: 0; 
-  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  background-color: var(--mer-light-yellow);
+  width: 100vw;
+  border-radius: 20px;
+  padding: 5px;
+  margin: 5px;
+  border: 1px solid var(--mer-white);
 }
 
-#mer-signature {
+.short {
+ color: var(--mer-white);
   background-color: var(--mer-black);
-  border: 1px solid #333;
-  border-radius: 15px;
   padding: 10px;
+  width: 40vw;
+  height: auto;
+  border-radius: 50px;
+  margin: 30px auto !important; 
 }
 
-.main-dish,
-.regular-dish,
-.semi-regular,
-#mer-signature {
-  display: grid;
-  grid-template-columns: 1fr 100px;
-  gap: 10px;
-  align-items: center;
-  width: 100%;
-  box-sizing: border-box;
+.regular-dish {
+  background-color: var(--mer-soft-white);
+  width: 100vw;
+  border-radius: 20px;
+  padding: 5px;
+  margin: 5px;
+  border: 1px solid var(--mer-white);
 }
 
-/* The long description goes full width below, not squeezed */
-.main-dish p,
-.regular-dish p,
-.semi-regular p {
-  grid-column: 1 / -1;
-  text-align: left;
-}
-
-/* Images stay small on the right, like your Coffee photo */
-.main-dish-img,
-.regular-dish-img,
-.semi-regular-img,
-#mer-signature-img {
-  width: 30vw;
-  height: 30vh;
-  object-fit: cover;
-  grid-column: 2;
-  grid-row: 1;
-  border-radius: 50%;
-}
+.semi-regular {
+  background-color: var(--mer-soft-black);
+  width: 100vw;
+  margin: 5px;
+  height: auto;
+  border-radius: 20px;
+  border: 1px solid var(--mer-white);
+  
 
 /* TABLET - 2 columns */
 @media (min-width: 768px) {
