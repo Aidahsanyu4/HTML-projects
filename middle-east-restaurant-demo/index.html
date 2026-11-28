@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -23,8 +23,8 @@
     </div>
 
     <div id="cart-bar">
-      🛒 Orders: <span id="qty">0</span> | 
-      Total: sh. <span id="total">0</span>
+      🛒 Orders: <span id="cartQty">0</span> | 
+      Total: sh. <span id="cartTotal">0</span>
     </div>
                   </header>
   <main class="main">
@@ -37,12 +37,12 @@
     <div class="text">
     <h3>CHAR GRILLED</h3>
     <h3 class="big">DRUMSTICKS</h3>
-    <p>MER SIGNATURE</p>
-    <p class="mer-signature-txt">
+    <p class="mer-signature-text">
       Soaked in our special marinade and charred over the grill until smoky and juicy.
     </p>
   </div>
     <img class="mer-signature-img" src="https://images.pexels.com/photos/5476229/pexels-photo-5476229.jpeg">
+    <p>Mer Signature</p>
   </div>
 
 <!-- BREAKFAST -->
@@ -51,7 +51,7 @@
     <!-- DIV 1 - TEXT ONLY -->
     <div class="dish-text">
       <h3>Breakfast</h3>
-      <p class="short">START THE DAY</p>
+      <div class="short">START THE DAY</div>
       <p>
         A proper morning plate: a pair of sizzling sausages, a sunny fried egg, golden home fries, crisp house salad and warm toasted bread.
       </p>
@@ -59,18 +59,15 @@
 
     <!-- DIV 2 - BUTTONS -->
     <div class="dish-buttons">
-      <p class="extras">Served with:
+      <p class="extras">Served with:</p>
          <button onclick="pickDrink('Coffee', this)">Coffee</button>
         <button onclick="pickDrink('Tea', this)">Tea</button>
-      </p>
-      <p>
-        <button onclick="changeCart('Mer Breakfast', 25000, -1)">-</button>
-        <span id="qty-Mer Breakfast">0</span>
-        <button onclick="changeCart('Mer Breakfast', 25000, 1)">+</button>
-      </p>
-      <p>
-        <button onclick="changeCart('Mer Breakfast', 25000, 1)">Add - sh. 25000</button>
-      </p>
+      
+      <div class="buttons">
+        <button onclick="changeCart('Mer-Breakfast', 25000, -1)">-</button>
+        <span id="qty-Mer-Breakfast">0</span>
+        <button onclick="changeCart('Mer-Breakfast', 25000, 1)">+ sh25,000</button></div>
+      
   
       <img class="main-dish-img" src="https://images.pexels.com/photos/5840096/pexels-photo-5840096.jpeg" alt="breakfast.jpg">
       <p>Mer Original Breakfast</p>
@@ -88,20 +85,15 @@
         Juicy grilled chicken breast with sweet roasted plantain, toast and creamy avocado, soft poached eggs and steamed spinach served with juice & coffee.
       </p>
       <p class="extras">Served with:</p>
-<p>
   <button onclick="pickDrink('Coffee', this)">Coffee</button>
   <button onclick="pickDrink('Juice', this)">Juice</button>
-</p>
-<p>Chosen: <span id="drink-choice">None yet</span></p>
+
       <span>
-      <p> sh 34500
+      <div class="buttons">
   <button onclick="changeCart('Special Combo', 34500, -1)">-</button>
   <span id="qty-Special Combo">0</span>
-  <button onclick="changeCart('Special Combo', 34500, 1)">+</button>
-</p>
-<p>
-  <button onclick="changeCart('Special Combo', 34500, 1)">Add - sh. 34500</button>
-</p>
+  <button onclick="changeCart('Special Combo', 34500, 1)">+ sh 34,500</button>
+      </div>
       </span>
       <img class="regular-dish-img" src="https://images.pexels.com/photos/15076697/pexels-photo-15076697.jpeg">
     </div>
@@ -117,19 +109,15 @@
       <p>
         A colourful platter of fresh-cut fruit - light, juicy and naturally sweet.
       </p>
-      <p>sh 18000</p>
     </div>
 
     <!-- DIV 2 - BUTTONS + IMAGE -->
     <div class="fruit-buttons-img">
-      <p>
+      <div class="buttons">
         <button onclick="changeCart('Fruit Platter', 18000, -1)">-</button>
         <span id="qty-Fruit Platter">0</span>
-        <button onclick="changeCart('Fruit Platter', 18000, 1)">+</button>
-      </p>
-      <p>
-        <button onclick="changeCart('Fruit Platter', 18000, 1)">Add - sh. 18000</button>
-      </p>
+        <button onclick="changeCart('Fruit Platter', 18000, 1)">+ sh. 18,000</button>
+      </div>
       <img class="semi-regular-img" src="https://images.pexels.com/photos/27583260/pexels-photo-27583260.jpeg" alt="fruit-platter.jpg">
     </div>
 
@@ -137,86 +125,95 @@
     <div class="fruit-extras">
       <h3 class="extras">ADDITIONAL ON EXTRA</h3>
 
-      <p>Coleslaw - sh. 5500
+      <div class="button-extras">Coleslaw
         <button onclick="changeCart('Coleslaw', 5500, -1)">-</button>
         <span id="qty-Coleslaw">0</span>
-        <button onclick="changeCart('Coleslaw', 5500, 1)">+</button>
-      </p>
+        <button onclick="changeCart('Coleslaw', 5500, 1)">+ sh5,500</button>
+      </div>
 
-      <p>Small fruit bowl - sh. 6500
-        <button onclick="changeCart('Fruit Bowl', 6500, -1)">-</button>
+        <div class="button-extras">Small fruit bowl
+          <button onclick="changeCart('Fruit Bowl', 6500, -1)">-</button>
         <span id="qty-Fruit Bowl">0</span>
-        <button onclick="changeCart('Fruit Bowl', 6500, 1)">+</button>
-      </p>
-
-      <p>1000 Island - sh. 5500
+        <button onclick="changeCart('Fruit Bowl', 6500, 1)">+ sh6,500</button>
+      </div>
+      
+        <div class="button-extras">1000 Island
         <button onclick="changeCart('1000 Island', 5500, -1)">-</button>
         <span id="qty-1000 Island">0</span>
-        <button onclick="changeCart('1000 Island', 5500, 1)">+</button>
-      </p>
-
-      <p>Lactose-free milk - sh. 6000
+        <button onclick="changeCart('1000 Island', 5500, 1)">+ sh5,500</button>
+        </div>
+      
+        <div class="button-extras">Lactose-free milk
         <button onclick="changeCart('Lactose Milk', 6000, -1)">-</button>
         <span id="qty-Lactose Milk">0</span>
-        <button onclick="changeCart('Lactose Milk', 6000, 1)">+</button>
-      </p>
+        <button onclick="changeCart('Lactose Milk', 6000, 1)">+ sh6,000</button>
+        </div>
+      
 
-      <p>Pair of sausages - sh. 9500
-        <button onclick="changeCart('Sausages', 9500, -1)">-</button>
+        <div class="button-extras">Pair of sausages<button onclick="changeCart('Sausages', 9500, -1)">-</button>
         <span id="qty-Sausages">0</span>
-        <button onclick="changeCart('Sausages', 9500, 1)">+</button>
-      </p>
+        <button onclick="changeCart('Sausages', 9500, 1)">+ sh9,500</button>
+      </div>
     </div>
 
   </div>
 </div>
 
-  </div>
   </main>
 
 <!-- FOOTER -->
 <footer id="order" class="footer">
-  <a href="https://wa.me/256792986677">Order now <img class="whatsapp"></a>
-  <p>MIDDLE EAST RESTAURANT </p>
+  <a href="https://wa.me/256792986677" class="big">Order now</a>
+  <p class="short">MER</p>
 </footer>
-  <script>
-let cart = {};
+  
+<script>
+  let selectedDrink = "Coffee";
+
+function pickDrink(drink) {
+  selectedDrink = drink;
+  alert("You picked: " + drink);
+}
+  
+  let cart = {};
 
 function changeCart(name, price, change) {
   if (!cart[name]) cart[name] = { qty: 0, price: price };
   cart[name].qty += change;
-  if (cart[name].qty < 0) cart[name].qty = 0;
-  if (cart[name].qty === 0) delete cart[name];
+  if (cart[name].qty <= 0) delete cart[name];
 
-  // update the number on screen
   let qtySpan = document.getElementById("qty-" + name);
   if (qtySpan) qtySpan.textContent = cart[name] ? cart[name].qty : 0;
 
-  updateTotal();
-}
-
-function updateTotal() {
-  let total = 0;
+  let totalQty = 0, totalPrice = 0;
   for (let item in cart) {
-    total += cart[item].qty * cart[item].price;
+    totalQty += cart[item].qty;
+    totalPrice += cart[item].qty * cart[item].price;
   }
-  document.getElementById("total").textContent = total;
+  document.getElementById("cartQty").textContent = totalQty;
+  document.getElementById("cartTotal").textContent = totalPrice;
 }
 
 function sendOrder() {
-  let myNumber = "256792986677"; 
+  if (Object.keys(cart).length === 0) {
+    alert("Add something first!");
+    return;
+  }
   let message = "Hello Middle East Restaurant! My order:\n";
+  message += "Drink: " + selectedDrink + "\n";
   for (let item in cart) {
     message += item + " x " + cart[item].qty + " = " + (cart[item].qty * cart[item].price) + "\n";
   }
-  let total = document.getElementById("total").textContent;
-  message += "Total: " + total + " UGX";
-  let link = "https://wa.me/" + myNumber + "?text=" + encodeURIComponent(message);
-  window.open(link, "_blank");
-}
-  </script>
+  let total = document.getElementById("cartTotal").textContent;
+  message += "Total: sh. " + total;
+  let url = "https://wa.me/256792986677?text=" + encodeURIComponent(message);
+  window.open(url, "_blank");
+}</script>
 
 </body>
   </html>
+  
+
+  
   
   
